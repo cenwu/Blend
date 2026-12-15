@@ -1,0 +1,8 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+/MD5
+/src/*.o
+/src/*.dll
+/src/*.so
